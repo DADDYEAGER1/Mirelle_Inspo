@@ -1,0 +1,502 @@
+{
+  "section_1_file_authority": {
+    "statement": "SINGLE SOURCE OF TRUTH for Blog Gen Agent. POST_CONSTANTS are hardcoded; follow every keyword, H2, link, count and tone value exactly."
+  },
+  "section_2_post_constants": {
+    "slug": "terrys-nails",
+    "topic_slug": "pale-nails",
+    "canonical": "https://mirelleinspo.com/blog/pale-nails/terrys-nails",
+    "post_type": "spoke",
+    "intent": "informational",
+    "word_count": 1500,
+    "image_count": 7,
+    "show_inspo_gallery_link": false,
+    "template": "posts",
+    "hero_dimensions": "1200x675",
+    "category": "Nail Health (inferred, confirm)",
+    "publish_date": "2026-12-02",
+    "author": "jyoti-mirelle",
+    "expertise_type": "licensed_derm_or_nail_health_expert",
+    "expert_alias": "ben-frederick-md",
+    "expert_quote": "The biggest distinction I walk people through is pale nails that have always been that way versus pale nails that changed. Genetics and skin tone set a wide baseline. Someone with fair skin may have nail beds that look almost white their whole life, and that's just their normal.\n\nThe comparison that matters is your nails today against your nails six months ago. A move toward paleness tells you something changed in blood flow, oxygen delivery, or red blood cell count, and that's where conditions like iron deficiency anemia or even liver and kidney problems enter the picture.\n\nWhere it tips from worth watching to go get labs drawn is when pale nails show up alongside other signals. Persistent tiredness, shortness of breath doing things that used to be easy, yellowing of the skin or eyes, or swelling in the hands and feet. Any one of those paired with nails that look washed out compared to your own history is enough to bring up with your doctor. Nails alone don't diagnose anything, but nails plus fatigue plus breathlessness is a pattern that points a clinician toward a CBC, iron studies, or liver function tests.\n\nI tell people to think of their nail color like a fuel gauge. It doesn't tell you what's wrong with the engine, but when it drops from where it usually sits, you don't ignore it."
+  },
+  "section_3_cluster_snapshot": {
+    "pillar_slug": "pale-nails",
+    "pillar_title": "Pale Nails: Causes, What They Mean, When to See a Doctor",
+    "pillar_primary_keyword": "pale nails",
+    "this_post_slug": "terrys-nails",
+    "this_post_role": "spoke",
+    "show_inspo_gallery_link_cluster_default": false,
+    "keywords_to_avoid": [
+      "pale nails",
+      "terry's nails (this post's own keyword)",
+      "half and half nails",
+      "muehrcke's lines",
+      "chemo nails",
+      "nail blanch test",
+      "vitamin deficiency nails",
+      "no half moons on nails",
+      "nail color meaning",
+      "spoon nails",
+      "white spots on nails",
+      "beau's lines",
+      "superficial white onychomycosis",
+      "dark line on nail",
+      "nail psoriasis vs fungus",
+      "diabetic nail care",
+      "nail recovery after gel",
+      "what does nail fungus look like",
+      "why are my nails weak and brittle",
+      "does biotin work for nails",
+      "what nail problems should i see a doctor about",
+      "can nail polish affect thyroid health",
+      "brittle nails after 50",
+      "nail ridges after 50"
+    ],
+    "mention_only_never_focus": "half-and-half (Lindsay's) nails, Muehrcke's lines, true leukonychia: name only to differentiate, then link."
+  },
+  "section_4_serp_analysis": {
+    "blog_gen_instruction": "Use our_strategic_approach for intro and conclusion angle. Use only figures in verified_evidence.",
+    "competitor_gaps": [
+      "Modern odds: pages repeat Terry's 1954 figure (82 of 100 cirrhosis inpatients; Wikipedia says 80%) with no modern denominator. Demand: UPMC, MNT, Apollo FAQs ('without cirrhosis', 'what stage', 'always liver').",
+      "Look-alike how-to: MNT only lists them, CC and Healthline cover one. Demand: MNT and a hospital FAQ ('mistaken for other conditions'), NIDirect (fungus).",
+      "Healthy or lifelong cases: one line on aging. Demand: UPMC H2, CC, MNT.",
+      "Reversal timeline: CC, Apollo, UPMC disagree, none gives timing. Demand: all three FAQs.",
+      "What the doctor checks: thin in UPMC, Apollo, MNT."
+    ],
+    "missing_semantic_territory": [
+      "nail bed vs nail plate",
+      "grows out vs stays at base",
+      "outpatient vs inpatient prevalence",
+      "sensitive vs specific sign",
+      "after liver transplant",
+      "sudden onset"
+    ],
+    "our_strategic_approach": "Competitors average 890 words: define, list causes, say see a doctor. We keep that baseline and add what they skip: 1954 vs 1984 to 2020 clinic numbers, who has the sign with no disease, a look-alike check, and a reversal timeline. Seven query-shaped H2s replace generic Overview and Causes blocks, each with a numbers-first answer. Never imply harmless; every source says get checked.",
+    "verified_evidence": [
+      "Terry 1954 Lancet: white nails in 82 of 100 consecutive cirrhosis patients.",
+      "Holzberg and Walker 1984: 512 inpatients, 25.2% had it; linked to cirrhosis, heart failure, adult-onset diabetes, age. Distal band 0.5 to 3.0 mm.",
+      "Park 1992: 444 inpatients, 30.6%; cirrhosis 57%, heart failure 51.5%, diabetes 49% (significant); kidney failure 19%, cancer 18% (not).",
+      "Nelson 2018 J Gen Intern Med, 503 outpatients: about ten times rarer than inpatients (3 to 8% by rater); no link to heart failure, diabetes, hepatitis C, kidney disease, low albumin; only cirrhosis stayed linked (likelihood ratio 3.7 to 10.1); insensitive but highly specific.",
+      "Sack et al., 1,000 hepatology and GI clinic patients (2016 to 2020): 117 had it; 25.6% of cirrhosis patients.",
+      "Roat and Zucker (2018 review): gone two months after liver transplant in two patients (case reports).",
+      "Witkowska 2017: Terry's whiteness is in the nail bed and stays near the base as nails grow; true leukonychia grows out.",
+      "About 80% of nail bed white (MSD Manual). Lindsay's distal red-brown band roughly 20 to 60% (sources vary); Terry's under 20%.",
+      "Mechanism unsettled: fewer or damaged small vessels plus more connective tissue. Omit UPMC's albumin and anemia explanations (studies found no link).",
+      "Healthy cases: aging (CC, MNT, UPMC, Healthline), children to age 4 (Nelson intro), Cureus 2025 case report, one-nail and toenail cases (CC).",
+      "Pressure: CC and UPMC say whiteness may briefly fade; sources differ. Attribute, never present as a test."
+    ],
+    "top_5_fetched_pages_summary": [
+      {
+        "url": "https://my.clevelandclinic.org/health/symptoms/22890-terrys-nails",
+        "words": 785,
+        "h2": 5,
+        "kw": 41,
+        "note": "Clear Q&A, 2022, no numbers"
+      },
+      {
+        "url": "https://www.upmc.com/healthbeat/family-health/terrys-nails",
+        "words": 985,
+        "h2": 5,
+        "kw": 37,
+        "note": "Best liver detail, no odds"
+      },
+      {
+        "url": "https://www.healthline.com/health/terrys-nails",
+        "words": 729,
+        "h2": 5,
+        "kw": 16,
+        "note": "Skin-tone lunula note, thin"
+      },
+      {
+        "url": "https://www.medicalnewstoday.com/articles/terrys-nails",
+        "words": 831,
+        "h2": 6,
+        "kw": 21,
+        "note": "Look-alikes listed, no how-to"
+      },
+      {
+        "url": "https://www.apollohospitals.com/symptoms/terrys-nails",
+        "words": 1122,
+        "h2": 10,
+        "kw": 40,
+        "note": "Broadest, generic, loose claims"
+      }
+    ],
+    "also_fetched": "LITFL (clinical, source of 1984 and 1992 figures), Wikipedia (outdated 80%).",
+    "top_5_word_count_average": 890,
+    "top_5_keyword_density_average": 31,
+    "recommended_image_count_validation": "7 confirmed; competitors use one image each."
+  },
+  "section_5_audience_intelligence": {
+    "blog_gen_instruction": "Primary creative brief. One anxious adult; never diagnose.",
+    "who_they_are": "Adults, often 40+, or adult children checking a parent's hands, who saw mostly white nails with a pink or brown tip and landed on liver-disease pages.",
+    "what_they_want_from_this_post": "A straight answer on how worried to be, how to rule out look-alikes, and what to do next.",
+    "what_frustrates_them": "Every page leads with cirrhosis and a 1954 stat, then says see a doctor with no odds.",
+    "top_5_pain_points": [
+      "Fear of liver failure",
+      "Cannot tell it from half-and-half or plain white nails",
+      "No idea how common it is in healthy people",
+      "Unsure whether to book a visit if they feel fine",
+      "Unclear whether it reverses"
+    ],
+    "exact_user_phrases": [
+      "white nails with a pink tip",
+      "washed-out nails",
+      "frosted glass look",
+      "no half moon",
+      "can you have Terry's nails without cirrhosis",
+      "what stage of liver disease",
+      "mistaken for any other condition",
+      "displayed this appearance as long as I can recall"
+    ],
+    "phrase_source": "Fetched-page FAQ headings and one LITFL reader comment; Quora, Pinterest, YouTube, salongeek returned nothing.",
+    "intent_content_signals": [
+      "Answer-first under each H2",
+      "Normal vs Terry's checklist",
+      "Named studies with numbers",
+      "Seek-care checklist",
+      "Labeled nail visual",
+      "Short FAQ blocks"
+    ]
+  },
+  "section_6_semantic_keyword_data": {
+    "blog_gen_instruction": "Primary keyword in strong tags every mention. AEO terms trigger direct answer paragraphs.",
+    "primary_keyword": "terry's nails",
+    "keyword_variations": [
+      "what are Terry's nails",
+      "Terry's nails meaning",
+      "Terry's nails causes",
+      "Terry's nails symptoms",
+      "Terry's nails and aging",
+      "Terry's nails without liver disease",
+      "Terry's nails in healthy people"
+    ],
+    "cluster_keywords": [
+      "apparent leukonychia",
+      "nail bed",
+      "lunula",
+      "distal band",
+      "liver cirrhosis",
+      "congestive heart failure",
+      "type 2 diabetes",
+      "chronic kidney disease",
+      "hyperthyroidism",
+      "Richard Terry 1954"
+    ],
+    "lsi_terms": [
+      "ground glass appearance",
+      "frosted glass",
+      "washed-out nail bed",
+      "distal band 0.5 to 3 mm",
+      "nail bed vs nail plate",
+      "connective tissue overgrowth",
+      "telangiectasias",
+      "absent lunula",
+      "opaque white",
+      "bilateral and symmetrical",
+      "sensitivity and specificity",
+      "likelihood ratio",
+      "outpatient prevalence",
+      "liver function tests",
+      "nail changes after liver transplant"
+    ],
+    "aeo_terms": [
+      "What are Terry's nails?",
+      "What do Terry's nails look like?",
+      "Do Terry's nails always mean liver disease?",
+      "Can you have Terry's nails without cirrhosis?",
+      "Are Terry's nails normal with age?",
+      "How do you tell Terry's nails from other white nails?",
+      "Can Terry's nails go away?",
+      "When should you see a doctor about Terry's nails?"
+    ],
+    "technical_terms": [
+      "apparent leukonychia",
+      "lunula",
+      "nail bed",
+      "nail plate",
+      "telangiectasia",
+      "cirrhosis"
+    ],
+    "user_language": [
+      "washed-out nails",
+      "white nails with a pink tip",
+      "frosted glass look",
+      "no half moon",
+      "thin pink strip at the tip",
+      "has had it as long as I remember",
+      "feel fine but nails look odd"
+    ]
+  },
+  "section_7_voice_and_ai_queries": {
+    "blog_gen_instruction": "Answer each in its H2 body; route leftovers to faqItems.",
+    "queries": [
+      "What percentage of people with cirrhosis have Terry's nails?",
+      "What stage of liver disease do you get Terry's nails?",
+      "Can you have Terry's nails and be healthy?",
+      "What is the difference between Terry's nails and half-and-half nails?",
+      "How can I tell Terry's nails from fungus or ordinary white marks?",
+      "How long do Terry's nails take to go away after treatment?",
+      "Can Terry's nails happen on just one nail or on toenails?",
+      "Are Terry's nails a sign of cancer?",
+      "Should I see a doctor if I have Terry's nails but feel fine?",
+      "What tests do doctors order for Terry's nails?",
+      "Can stress cause Terry's nails?",
+      "Do Terry's nails come on suddenly?"
+    ]
+  },
+  "section_8_hook_and_ctr": {
+    "blog_gen_instruction": "Read before title, meta, intro, first H2. Title and meta are locked; use exactly.",
+    "real_serp_findings_summary": "Competitor titles are keyword-first lists (Causes, Symptoms, Treatment) or question-led definitions; every meta defines the sign and names liver disease or aging. None frames the reader's real decision (liver sign, aging, or neither) or signals evidence or look-alike help.",
+    "selected_option_rationale": "Front-loads the keyword and tests the gap with a three-outcome decision frame none of the five titles offer.",
+    "title": "Terry's Nails: Liver Sign, Aging, or Something Else?",
+    "title_char_count": 52,
+    "meta_description": "Searching Terry's nails leads straight to liver disease. See what clinic studies show, how to spot look-alikes, and when to get checked.",
+    "meta_char_count": 136,
+    "intro_hook_brief": "Claim: Terry's nails are a real sign that deserves a check, but the headline figure (82 of 100 with cirrhosis) describes 1954 hospital inpatients, not everyone with the look. Promise a clearer, calmer picture; never imply harmless.",
+    "first_h2_hook_direction": "Phrase H2-1 as the literal query; open with the narrow definition so ordinary pale or white nails visibly do not qualify ('is mine actually Terry's?')."
+  },
+  "section_9_search_journey": {
+    "blog_gen_instruction": "Emotional contract; rewrite any paragraph that breaks the arc.",
+    "reader_arrival_state": "Worried after seeing 'liver' in every result, wanting a straight answer.",
+    "journey_arc": [
+      "Name what they see; confirm it is a recognized sign",
+      "Reframe the liver headline with 1954 vs modern numbers",
+      "Show everything else it can be, including healthy cases",
+      "Separate it from look-alikes",
+      "Reversal, what a doctor checks, when to go"
+    ],
+    "promise_to_deliver": "A clear, evidence-based answer on what Terry's nails do and do not mean, and what to do next.",
+    "exit_state": "Informed and calmer, clear on whether to book a checkup."
+  },
+  "section_10_content_structure": {
+    "blog_gen_instruction": "Follow exactly; budgets in section_15 block_2. H3s optional.",
+    "h1": "Terry's Nails: What They Look Like, What They Mean and When to Get Checked",
+    "h2_structure": [
+      "H2-1 What Do Terry's Nails Look Like?",
+      "H2-2 Do Terry's Nails Always Mean Liver Disease?",
+      "H2-3 What Else Causes Terry's Nails?",
+      "H2-4 Can You Have Terry's Nails and Be Healthy?",
+      "H2-5 How Do You Tell Terry's Nails From Other White Nails?",
+      "H2-6 Can Terry's Nails Go Away?",
+      "H2-7 When Should You See a Doctor About Terry's Nails?"
+    ],
+    "word_budget": {
+      "introduction": 210,
+      "conclusion": 160,
+      "per_h2": "section_15 block_2"
+    }
+  },
+  "section_11_internal_links": {
+    "blog_gen_instruction": "All 6 appear, anchors verbatim, woven into prose.",
+    "all_internal_links": [
+      {
+        "url_or_slug": "/blog/pale-nails/no-half-moons-on-nails",
+        "title": "No Half Moons on Your Nails?",
+        "anchor_text": "what a missing half moon can mean",
+        "placement_note": "H2-1, lunula fades",
+        "link_type": "cluster-spoke"
+      },
+      {
+        "url_or_slug": "https://mirelleinspo.com/blog/nail-health/nail-color-meaning-health",
+        "title": "Nail Color Meaning 2026",
+        "anchor_text": "what each nail color can mean, from harmless stains to warning signs",
+        "placement_note": "H2-4, many color changes harmless",
+        "link_type": "cross-site"
+      },
+      {
+        "url_or_slug": "/blog/pale-nails/half-and-half-nails",
+        "title": "Half-and-Half Nails",
+        "anchor_text": "half-and-half nails, the kidney-linked look-alike",
+        "placement_note": "H2-5, first look-alike",
+        "link_type": "cluster-spoke"
+      },
+      {
+        "url_or_slug": "/blog/pale-nails/muehrckes-lines",
+        "title": "Muehrcke's Lines",
+        "anchor_text": "Muehrcke's lines and the white bands that fade under pressure",
+        "placement_note": "H2-5, second look-alike",
+        "link_type": "cluster-spoke"
+      },
+      {
+        "url_or_slug": "/blog/pale-nails/nail-blanch-test",
+        "title": "Nail Blanch Test",
+        "anchor_text": "the nail blanch test you can do at home",
+        "placement_note": "H2-6, pressure and color return",
+        "link_type": "cluster-spoke"
+      },
+      {
+        "url_or_slug": "/blog/pale-nails/pale-nails",
+        "title": "Pale Nails pillar",
+        "anchor_text": "what pale nails mean and when to see a doctor",
+        "placement_note": "H2-7, nails only pale",
+        "link_type": "cluster-pillar"
+      }
+    ]
+  },
+  "section_12_voice_tone": {
+    "blog_gen_instruction": "Layer on Mirelle framework; no generic AI tone.",
+    "recommended_voice": "Calm, confident educator",
+    "tone_characteristics": [
+      "Reassuring, never dismissive",
+      "Number-led and precise",
+      "Terms defined once",
+      "No alarm words"
+    ],
+    "language_style": "Short declarative answer first, then one supporting number; direct 'you'; no diagnosis.",
+    "audience_match": "An anxious non-clinician needs steadiness and specifics."
+  },
+  "section_13_external_links": {
+    "blog_gen_instruction": "Use both, woven naturally.",
+    "links": [
+      {
+        "url": "https://my.clevelandclinic.org/health/symptoms/22890-terrys-nails",
+        "context": "H2-4, aging and one-nail cases",
+        "anchor_suggestion": "Cleveland Clinic's overview of Terry's nails"
+      },
+      {
+        "url": "https://litfl.com/terrys-nails/",
+        "context": "H2-2, 1984 and 1992 inpatient figures",
+        "anchor_suggestion": "a clinical review of the original studies"
+      }
+    ]
+  },
+  "section_14_featured_expert": {
+    "blog_gen_instruction": "Alias goes exactly into the expert frontmatter field. Use only exact words from expert_quote, meaning intact. The quote is about nail color change in general, never Terry's nails: frame it as his general guidance. Skip the red blood cell and anemia sentence (implies a cause studies reject). The pillar already uses the fuel gauge and fair-skin lines.",
+    "expert_alias": "ben-frederick-md",
+    "expert_quote": "Identical to section_2 expert_quote.",
+    "suggested_placement": "H2-4: 'The comparison that matters is your nails today against your nails six months ago.' H2-7: his symptom list and 'Nails alone don't diagnose anything, but nails plus fatigue plus breathlessness is a pattern that points a clinician toward a CBC, iron studies, or liver function tests.'"
+  },
+  "section_15_execution_plan": {
+    "blog_gen_instruction": "READ FIRST. Lock every value.",
+    "block_1_keyword_execution": {
+      "primary_keyword": "terry's nails",
+      "top_5_density_baseline": 31,
+      "total_mention_target": 33,
+      "first_100_words_plan": {
+        "rule": "Twice, mandatory",
+        "mention_1": "intro sentence 1, the visual moment",
+        "mention_2": "intro sentence 2 or 3, the promise"
+      },
+      "first_half_target": "19 in first 750 words",
+      "second_half_target": "14 in last 750",
+      "strong_tag_rule": "All 33 in <strong>; scan every paragraph.",
+      "keywords_to_avoid_active": "section_3"
+    },
+    "block_2_word_budget": {
+      "total_target": "1500 +/-50, never exceed",
+      "introduction": 210,
+      "conclusion": 160,
+      "h2_budgets": [
+        "H2-1: 150 medium",
+        "H2-2: 220 high",
+        "H2-3: 150 medium",
+        "H2-4: 140 medium",
+        "H2-5: 170 high",
+        "H2-6: 120 low",
+        "H2-7: 180 high"
+      ],
+      "tracking_rule": "Track running total per H2; cut before moving on."
+    },
+    "block_3_image_plan": {
+      "total_images": 7,
+      "hero_image": "frontmatter only",
+      "body_images": 6,
+      "assignments": [
+        {
+          "image_number": 1,
+          "place_after": "H2-1",
+          "image_type": "standard_inspiration",
+          "section_context": "fair-skin hand, milky nail beds, thin pink tip band"
+        },
+        {
+          "image_number": 2,
+          "place_after": "H2-2",
+          "image_type": "standard_inspiration",
+          "section_context": "deeper skin tone hand, opaque nail beds, brown tip band"
+        },
+        {
+          "image_number": 3,
+          "place_after": "H2-3",
+          "image_type": "standard_inspiration",
+          "section_context": "older hands at rest, subtle frosted nails"
+        },
+        {
+          "image_number": 4,
+          "place_after": "H2-4",
+          "image_type": "standard_inspiration",
+          "section_context": "young adult hand, natural milky nails"
+        },
+        {
+          "image_number": 5,
+          "place_after": "H2-5",
+          "image_type": "infographic",
+          "section_context": "grid: Terry's, half-and-half, Muehrcke's, true leukonychia; share white, band position, grows out or stays"
+        },
+        {
+          "image_number": 6,
+          "place_after": "H2-7",
+          "image_type": "standard_inspiration",
+          "section_context": "healthy pink nails with half moons as a baseline"
+        }
+      ],
+      "image_type_rule": "No tool or process shots; no photo side-by-sides.",
+      "path_rule": "/images/blog/pale-nails/terrys-nails/filename.webp"
+    },
+    "block_4_opening_technique_assignments": {
+      "rule": "No two consecutive alike; conclusion T1 or T3. Only T1 and T3 are defined in this spec; swap in other Blog Gen techniques if the rule holds.",
+      "assignments": [
+        "Introduction: T1 The Claim",
+        "H2-1: T3 The Reframe",
+        "H2-2: T1",
+        "H2-3: T3",
+        "H2-4: T1",
+        "H2-5: T3",
+        "H2-6: T1",
+        "H2-7: T3",
+        "Conclusion: T1"
+      ]
+    },
+    "block_5_link_placements": {
+      "rule": "Verbatim anchors; full URLs and context in section_11.",
+      "links": [
+        "no-half-moons: H2-1",
+        "nail-color-meaning: H2-4",
+        "half-and-half: H2-5",
+        "muehrckes-lines: H2-5",
+        "nail-blanch-test: H2-6",
+        "pale-nails pillar: H2-7"
+      ]
+    },
+    "block_6_aeo_geo_plan": {
+      "aeo_assignments": [
+        "What are: Intro and H2-1",
+        "What do look like: H2-1",
+        "Always liver: H2-2",
+        "Without cirrhosis: H2-3",
+        "Normal with age: H2-4",
+        "Tell from other white nails: H2-5",
+        "Go away: H2-6",
+        "See a doctor: H2-7"
+      ],
+      "aeo_execution": "2-3 sentence direct answer immediately after the heading, before elaboration.",
+      "geo_entity_statements": [
+        "Terry's nails: H2-1",
+        "lunula: H2-1",
+        "apparent leukonychia (whiteness from the nail bed, not the plate): H2-5"
+      ]
+    },
+    "block_7_active_constraints": {
+      "em_dash_banned": "No long em dash; use comma, new sentence or parentheses.",
+      "banned_vocab_watch": "Banned list not supplied; check crucial, vital, delve, navigate, comprehensive, unlock against it.",
+      "american_english_active": "color, anemia, aging, gray, hemorrhage.",
+      "ymyl_rules": "No diagnosis, never imply harmless. Never present 82 of 100 or 80% as current prevalence. Call it a sign, not a syndrome. Mechanism is a leading theory only.",
+      "keyword_density_reminder": "Check total after every 2 H2s against 33; first half denser.",
+      "image_path_reminder": "/images/blog/pale-nails/terrys-nails/filename.webp",
+      "link_reminder": "Cluster /blog/pale-nails/[slug]; cross-site exact URL.",
+      "hero_image_reminder": "Frontmatter only.",
+      "expert_quote_reminder": "Alias ben-frederick-md; exact extracts, general nail-color framing."
+    }
+  }
+}
