@@ -1,0 +1,213 @@
+# INPUT FILE: pale nails (Cluster 8, Post 1, pillar)
+
+## 1. FILE AUTHORITY
+THIS FILE IS THE SINGLE SOURCE OF TRUTH FOR THE BLOG GEN AGENT. POST_CONSTANTS are hard locks. Do not ask, adjust, or override. Read section 15 FIRST.
+
+## 2. POST_CONSTANTS
+- slug: pale-nails
+- topic_slug: pale-nails
+- canonical: https://mirelleinspo.com/blog/pale-nails/pale-nails
+- post_type: pillar
+- intent: informational
+- word_count: 2500 (reference ceiling, not a quota. Finish under it if the post is complete. Never pad.)
+- image_count: 11 (1 hero + 10 body, one per H2)
+- show_inspo_gallery_link: false
+- template: center
+- hero_dimensions: 1200x630
+- category: Nail Health (verify against category list)
+- publish_date: 2026-12-02 (verify)
+- author: jyoti-mirelle
+- expertise_type: licensed_derm_or_nail_health_expert
+- expert_alias: ben-frederick-md
+- expert_quote: see section 14 (verbatim)
+
+## 3. CLUSTER SNAPSHOT
+- pillar_slug: pale-nails | pillar_title: Pale Nails: Causes, What They Mean, When to See a Doctor | pillar_primary_keyword: pale nails | this_post: pale-nails (pillar)
+- show_inspo_gallery_link_cluster_default: false
+- keywords_to_avoid (never focus terms): pale nails (as any other post's target), terry's nails, half and half nails, muehrcke's lines, chemo nails, nail blanch test, vitamin deficiency nails, no half moons on nails, nail color meaning, spoon nails, white spots on nails, beau's lines, superficial white onychomycosis, dark line on nail, nail psoriasis vs fungus, diabetic nail care, nail recovery after gel, what does nail fungus look like, why are my nails weak and brittle, does biotin work for nails, what nail problems should i see a doctor about, can nail polish affect thyroid health, brittle nails after 50, nail ridges after 50
+
+## 4. SERP ANALYSIS
+- research_basis: ~20 searches + 5 full-page fetches. Live Google autocomplete, PAA, Trends and site: operators were not available; audience data comes from Mumsnet and HealthTap threads. Word counts are body-text counts, rounded.
+- top_5_fetched_pages (URL | words | headings | exact "pale nails" mentions | note):
+  1. medicalnewstoday.com/articles/325562 | ~1,150 | 10 H2 | 0 | Generic skin pallor. Title promises dark vs light skin, body never delivers. Nail beds get one line.
+  2. webmd.com/skin-problems-and-treatments/nails-look-weird | ~800 | 1 H2 + 11 question headings | 0 | Best scannable format. Pale gets one paragraph, no next steps.
+  3. emedihealth.com/skin-beauty/nail-care/nails-and-health | ~1,900 | 9 H2 + 10 H3 | 2 | Only page with a pale/dull section (aging, iron). Disease list, no action.
+  4. health.clevelandclinic.org/nails-and-your-health | ~1,250 | 1 H2 + 12 H3 | 0 | Dermatologist voice. Zero pale coverage.
+  5. medicinenet.com/nail_health_pictures_slideshow/article.htm | ~1,150 | 11 H3 + 6 H4 | 1 | Pale slide is ~85 words. Cites the over-60 survey: almost 3 in 4 had pale, dull nails.
+- top_5_word_count_average: ~1,250 | top_5_keyword_density_average: 0.6 exact mentions (0,0,2,0,1)
+- competitor_gaps (each confirmed on 2+ sources):
+  1. "Is my color normal for me?" No page gives a baseline method. Demand: Mumsnet, HealthTap, expert quote.
+  2. Darker skin guidance (MNT title promises it, body skips it). Demand: MNT, snappyliving, cluster merge note.
+  3. Cold hands/Raynaud's vs real pallor. Demand: HealthTap, Mumsnet, Mayo, Harvard.
+  4. What to do next: named tests, and not starting iron before testing. Demand: Mayo, BC Guidelines, HealthTap, expert quote.
+  5. Pale vs white vs banded patterns are blurred together. Demand: WebMD, MedicineNet, HealthTap.
+- missing_semantic_territory: nail bed baseline, self-history comparison, skin tone and pallor, lips/gums/inner eyelid check, ferritin, CBC, iron before testing, temporary vs persistent.
+- SERP contamination: "pale nails" also returns nail-polish-for-pale-skin pages. Stay health intent. No polish content.
+- our_strategic_approach: All five competitors bury pale nails inside a general "what your nails say" disease list (avg ~1,250 words, 0.6 exact mentions). This post owns the decision: is this normal for me. It adds a self-baseline method, a skin-tone section, a temporary vs persistent split, and a named-tests path with an iron-after-testing warning. H2s copy real forum questions, not disease labels. Each H2 opens with a direct answer. Spokes are linked exactly where a reader's pattern changes (band, lines, chemo, half moons).
+- recommended_image_count_validation: 11 matches the two most visual competitors (eMediHealth ~12, MedicineNet 11).
+
+## 5. AUDIENCE INTELLIGENCE
+- who_they_are: Adults who just noticed nail beds look whiter than before, or can't tell if theirs are normal. Often fair-skinned, fatigued, or cold-handed. Anxious about anemia. Some 50+.
+- wants: A straight answer on normal vs not, then one clear next step.
+- frustrations: Disease lists with no way to narrow down; "see your doctor" with no test names; no darker-skin help.
+- top_5_pain_points: (1) can't tell normal from changed (2) fear it's anemia or worse (3) scary lists, no triage (4) don't know which test or how urgent (5) conflicting advice on cold hands, age, skin tone
+- exact_user_phrases: "my whole nail beds have gone very pale and white, I'm so worried" | "I just assumed I am very pale skinned so my nail beds are this colour" | "Why are my fingernails so white? Am I anemic?" | "is it mean that i am bloodless" | "worried is it anemia" | "lighter than the rest of my hand" | "are your nail beds pale compared to those of others" | "my nails are nearly always white and almost pale purple" | "ghostly" | "washed out"
+- intent_content_signals: question-style headings (WebMD format) | direct answer first | medically reviewed feel | "compare to your own history" framing | named tests | skin-tone specifics | clear urgent vs non-urgent split
+- guardrails: Nail color alone never diagnoses (WebMD, expert). No supplement doses. No nail bed recovery timeline (no source found). Capillary refill (<2 sec, MedlinePlus) measures blood flow, not anemia. Raynaud's: fingers turn white then blue (Mayo). Iron deficiency is the most common anemia (MNT).
+
+## 6. SEMANTIC KEYWORD DATA
+Wrap every body mention of the primary keyword in <strong>.
+- primary_keyword: pale nails
+- keyword_variations (not counted toward target): pale nail beds | pale fingernails | nails look pale | nails turning pale | why are my nails pale | causes of pale nail beds | pale nail bed color | paler nails than usual
+- cluster_keywords: anemia and nails | iron deficiency anemia | low hemoglobin | low red blood cell count | nail bed pallor | complete blood count | ferritin level | iron studies | cold hands and nail color | nail bed color and skin tone | nails paler with age | heavy periods and iron loss
+- lsi_terms: pallor | hemoglobin | oxygen delivery | capillaries | blood flow | nail bed | nail plate | red blood cells | iron stores | circulation | Raynaud's phenomenon | fatigue | shortness of breath | jaundice | inner lower eyelid | gums and lips | melanin | baseline
+- aeo_terms: What do pale nails mean? | Is it normal to have pale nails? | What color should nail beds be on dark skin? | Are pale nails a sign of anemia? | Can cold hands cause pale nails? | Are pale nails normal with age? | Can liver or kidney problems cause pale nails? | What is the difference between pale nails and white nails? | When should you see a doctor about pale nails? | What tests check the cause of pale nails? | Should you take iron if your nails are pale? | Do pale nails go back to normal after treatment?
+- technical_terms: pallor | hemoglobin | ferritin | complete blood count (CBC) | iron deficiency anemia | Raynaud's phenomenon | capillary refill time
+- user_language: ghostly | washed out | almost white | more white than pink | lighter than the rest of my hand | without color | paler than usual | just my normal | worried it's anemia
+- drift_warning: Do not write nail color charts or "healthy nail color" lists (nail color meaning is reserved). Keep liver, kidney, chemo and band patterns to a sentence plus link.
+
+## 7. VOICE AND AI QUERIES
+Answer each in its H2 body. Unplaceable ones go to faqItems.
+1. Why are my nails so pale all of a sudden?
+2. Are pale nails always a sign of anemia?
+3. What does it mean if my nail beds are almost white?
+4. Is it normal for nail beds to be pale if I have fair skin?
+5. How can I tell if my nails are pale for me or just my normal?
+6. What color should nail beds be on brown or black skin?
+7. Can cold hands make nails look pale?
+8. What other symptoms go with pale nails and anemia?
+9. Should I see a doctor if only my nails look pale?
+10. What blood tests check why my nails are pale?
+11. Can liver or kidney problems make nails pale?
+12. Do nails get pink again after iron treatment?
+13. Why do my nails look paler as I get older?
+14. Is a pale nail bed the same as white nails?
+15. Can I check for anemia by looking at my nails?
+16. Should I take iron if my nails are pale?
+17. When are pale nails an emergency?
+
+## 8. HOOK AND CTR
+- real_serp_findings_summary: Competitor titles lean on "what your nails say about your health" or warnings (WebMD, eMediHealth, Cleveland, MedicineNet). MNT uses "skin paleness". None front-loads the symptom, adds a year, or promises a way to judge your own nails.
+- selected_option_rationale: Front-loads the exact symptom and tests the gap: a decision aid (normal vs red flag) no competitor offers.
+- title: Pale Nails 2026: How to Tell Normal From a Red Flag
+- title_char_count: 51
+- meta_description: Pale nails or a washed-out nail bed? Learn your baseline, how skin tone changes the look, which symptoms mean labs, and when to see a doctor.
+- meta_char_count: 141
+- intro_hook_brief: Open on the moment of doubt: your nail beds look paler than you remember, and you can't tell if that's just your skin or something changed. Promise a one-minute way to judge by your own history, not a disease list. Keyword twice in first 100 words.
+- first_h2_hook_direction: H2-1 opens with the direct answer, then one pivot line: what matters is what is normal for you.
+
+## 9. SEARCH JOURNEY
+- reader_arrival_state: Uneasy, slightly embarrassed to be googling their fingertips, wants to know if their color is normal before deciding to worry.
+- journey_arc: (1) H2-1 to 2: answer plainly, give the own-baseline check (2) H2-3: include darker skin tones (3) H2-4 to 6: causes from most common to rarer, no panic (4) H2-7: pattern map routes to spokes (5) H2-8 to 10: action, tests, what recovery looks like
+- promise_to_deliver: You will know in minutes whether your nail color is just your normal or worth a doctor visit, and exactly what to ask for.
+- exit_state: Calm, informed, and clear on one next step.
+
+## 10. CONTENT STRUCTURE
+- h1: Pale Nails: What They Mean and When to See a Doctor
+- Headings are exempt from the mention count and strong-tag rule.
+- word_budget: intro 225 | conclusion 175
+- h2_structure (heading | words | must cover):
+  1. What Do Pale Nails Mean? | 180 | Nail bed color comes from blood in capillaries. Paler = less hemoglobin or less blood flow.
+  2. How Can You Tell if Pale Nails Are Normal for You? | 260 | Own-baseline method, compare to six months ago, genetics and skin tone, lips/gums check. Expert extracts.
+  3. What Do Pale Nail Beds Look Like on Darker Skin Tones? | 240 | MNT: pallor happens in any skin tone and shows in nail beds, lips, gums, tongue. Nail beds carry no skin pigment (MedicineNet) but baseline varies. Lower-authority tip: inner lower eyelid (attribute softly). No expert quote for this section.
+  4. Are Pale Nails a Sign of Anemia? | 260 | Iron deficiency most common (MNT). Blood loss, heavy periods, B12 and folate (link L6). MNT link E1.
+  5. Can Cold Hands, Circulation or Age Cause Pale Nails? | 200 | Cold/Raynaud's (Mayo, Harvard), age stat (MedicineNet), refill under 2 sec measures blood flow not anemia (link L5).
+  6. Can Liver, Kidney or Heart Problems Make Nails Pale? | 200 | Brief. Rare, comes with other symptoms (WebMD). Links L1, L2.
+  7. Pale, White or Banded: Which Nail Pattern Do You Have? | 220 | Pattern map. Links L3, L4, L7. White spots are a different issue.
+  8. When Should You See a Doctor About Pale Nails? | 220 | Expert red-flag symptoms. Pale alone: see doctor within days if it persists (MNT). Emergency: bleeding or trouble breathing (MNT). Links L9, E2.
+  9. What Tests Find the Cause, and Should You Take Iron First? | 220 | CBC, ferritin (Mayo). Confirm with testing before iron (BC Guidelines). Iron takes months (Mayo). Link L8.
+  10. Will Pale Nails Go Back to Normal? | 100 | Cause-dependent. Nail plate growth 6 to 9 months (eMediHealth). No nail bed timeline promised.
+
+## 11. INTERNAL LINKS
+Cluster anchors verbatim. Total 9 (7 locked cluster + 2 cross-site). The 4 to 6 cap applies only to non-mandatory links.
+| ID | URL | Anchor | Type |
+|---|---|---|---|
+| L1 | /blog/pale-nails/terrys-nails | what Terry's nails look like and what they mean | cluster-spoke |
+| L2 | /blog/pale-nails/half-and-half-nails | half-and-half nails and their link to kidney disease | cluster-spoke |
+| L3 | /blog/pale-nails/muehrckes-lines | Muehrcke's lines, the paired white bands across the nails | cluster-spoke |
+| L4 | /blog/pale-nails/chemo-nails | chemo nails and the white lines or color changes chemotherapy can cause | cluster-spoke |
+| L5 | /blog/pale-nails/nail-blanch-test | how to do the nail blanch test at home | cluster-spoke |
+| L6 | /blog/pale-nails/vitamin-deficiency-nails | which vitamin deficiencies change how nails look | cluster-spoke |
+| L7 | /blog/pale-nails/no-half-moons-on-nails | what it means when you have no half moons on your nails | cluster-spoke |
+| L8 | https://mirelleinspo.com/blog/nail-health/spoon-nails-koilonychia | spoon nails and the blood tests to ask for | cross-site |
+| L9 | https://mirelleinspo.com/nail-faqs/what-nail-problems-should-i-see-a-doctor-about | nail problems that need a doctor | cross-site |
+Placement: L6 in H2-4 (B12/folate anemia). L5 in H2-5 (refill is blood flow). L1, L2 in H2-6 (liver, kidney). L3, L4, L7 in H2-7. L9 in H2-8. L8 in H2-9 (tests). No gallery link.
+
+## 12. VOICE AND TONE
+- recommended_voice: Calm clinic-friendly educator
+- tone_characteristics: reassuring | plain-spoken | precise | never alarmist | practical
+- language_style: Short sentences, "you" throughout, one analogy only (the expert's fuel gauge). Say "can point to", never "means you have". State plainly that nail color alone can't diagnose.
+- audience_match: Anxious, self-checking readers need steadiness and a next step, not fear.
+
+## 13. EXTERNAL LINKS
+- E1: https://www.medicalnewstoday.com/articles/325562 | H2-4, causes of paleness | anchor: medically reviewed overview of what causes paleness
+- E2: https://health.clevelandclinic.org/nails-and-your-health | H2-8, dermatologist overview | anchor: a dermatologist's guide to nail changes
+
+## 14. FEATURED EXPERT
+- expert_alias: ben-frederick-md
+- suggested_placement: H2-2 for the baseline extracts (genetics/fair skin, "six months ago"). H2-8 for the "Nails alone don't diagnose anything" extract. Conclusion for the fuel gauge. Prefer extracts without the exact keyword (it would count toward the mention target).
+- expert_quote (verbatim, use whole or word-for-word extracts, never alter meaning):
+
+"The biggest distinction I walk people through is pale nails that have always been that way versus pale nails that changed. Genetics and skin tone set a wide baseline. Someone with fair skin may have nail beds that look almost white their whole life, and that's just their normal.
+
+The comparison that matters is your nails today against your nails six months ago. A move toward paleness tells you something changed in blood flow, oxygen delivery, or red blood cell count, and that's where conditions like iron deficiency anemia or even liver and kidney problems enter the picture.
+
+Where it tips from worth watching to go get labs drawn is when pale nails show up alongside other signals. Persistent tiredness, shortness of breath doing things that used to be easy, yellowing of the skin or eyes, or swelling in the hands and feet. Any one of those paired with nails that look washed out compared to your own history is enough to bring up with your doctor. Nails alone don't diagnose anything, but nails plus fatigue plus breathlessness is a pattern that points a clinician toward a CBC, iron studies, or liver function tests.
+
+I tell people to think of their nail color like a fuel gauge. It doesn't tell you what's wrong with the engine, but when it drops from where it usually sits, you don't ignore it."
+
+## 15. EXECUTION PLAN (READ FIRST. LOCK. DO NOT RECALCULATE.)
+
+### Block 1: Keyword execution
+- primary_keyword: pale nails
+- top_5_density_baseline: 0.6, rounded to 1
+- total_mention_target: 4 (1 + 3), body text only
+- first_100_words_plan: mention 1 = intro sentence 1. Mention 2 = intro sentence 3 (inside word 100).
+- first_half_target: 3 mentions (intro x2, one in H2-2 or H2-3), first ~1,250 words
+- second_half_target: 1 mention (conclusion)
+- strong_tag_rule: all 4 body mentions in <strong>. Use variations from section 6 everywhere else. Do not write the exact phrase in AEO answer paragraphs. Quote extracts containing it count toward the 4.
+- keywords_to_avoid_active: section 3 list
+
+### Block 2: Word budget (total 2,500, +/-50, never exceed)
+- Introduction 225 | Conclusion 175
+- H2-1 180 (low) | H2-2 260 (high) | H2-3 240 (high) | H2-4 260 (high) | H2-5 200 (medium) | H2-6 200 (medium) | H2-7 220 (medium) | H2-8 220 (high) | H2-9 220 (high) | H2-10 100 (low)
+- tracking_rule: Log running total after every H2. Cut inside the section if over. Never compensate later.
+
+### Block 3: Image plan (11 total)
+- hero: frontmatter only, never in body (1200x630)
+- body: 10, one after each H2 section's opening. Type standard_inspiration (bare nails, no polish, no hands doing tasks, no tools, no side-by-side photo comparisons) except #7.
+  1. H2-1: bare nails, healthy pink nail beds, soft light
+  2. H2-2: fair-skinned hand, naturally light nail beds (the "just my normal" look)
+  3. H2-3: medium and deep skin tone bare nails, daylight
+  4. H2-4: bare nails, noticeably washed-out nail beds
+  5. H2-5: hands near a winter window, muted tones
+  6. H2-6: bare nails on a calm neutral surface
+  7. H2-7: INFOGRAPHIC: pattern chooser with four labeled nail patterns (all pale, mostly white with pink tip, half white/half brown, paired white bands). Labels only, no diagnosis text.
+  8. H2-8: mature hands, bare nails, soft side light
+  9. H2-9: flat-lay of leafy greens, beans, lentils beside bare nails
+  10. H2-10: healthy pink bare nails, warm light
+- path: /images/blog/pale-nails/pale-nails/filename.webp
+
+### Block 4: Opening techniques
+Only T1 (The Claim) and T3 (The Reframe) are named in this file. Blog Gen may swap in others from its own library if no two consecutive match.
+Intro T3 | H2-1 T1 | H2-2 T3 | H2-3 T1 | H2-4 T3 | H2-5 T1 | H2-6 T3 | H2-7 T1 | H2-8 T3 | H2-9 T1 | H2-10 T3 | Conclusion T1
+Check every opener against banned_opening_approaches before the second sentence.
+
+### Block 5: Link placements
+Use section 11 and 13 exactly: H2-4 L6, E1 | H2-5 L5 | H2-6 L1, L2 | H2-7 L3, L4, L7 | H2-8 L9, E2 | H2-9 L8. Anchors verbatim, woven into prose, full paths.
+
+### Block 6: AEO and GEO
+Write a 2-3 sentence direct answer immediately after the H2, before any elaboration:
+- H2-1 "What do pale nails mean?" | H2-2 "Is it normal to have pale nails?" | H2-3 "What color should nail beds be on dark skin?" | H2-4 "Are pale nails a sign of anemia?" | H2-5 "Can cold hands cause pale nails?" and "Are pale nails normal with age?" | H2-6 "Can liver or kidney problems cause pale nails?" | H2-7 "What is the difference between pale nails and white nails?" | H2-8 "When should you see a doctor about pale nails?" | H2-9 "What tests check the cause of pale nails?" and "Should you take iron if your nails are pale?" | H2-10 "Do pale nails go back to normal after treatment?"
+GEO definition sentences (confident, no hedging): nail bed (H2-1) | pallor (H2-1) | iron deficiency anemia (H2-4) | Raynaud's phenomenon (H2-5) | complete blood count (H2-9) | ferritin (H2-9)
+
+### Block 7: Active constraints
+- em_dash_banned: replace with comma, new sentence, parentheses, or "but".
+- banned_vocab_watch (my list of likely slips; Blog Gen's own banned list governs): crucial | delve | navigate | landscape | journey | unlock | vital | essential
+- american_english_active: anemia (not anaemia), hemoglobin, color, pediatric. Many sources are British, so convert every spelling.
+- keyword_density_reminder: after H2-2 and H2-4, confirm 3 mentions used and 1 left for the conclusion.
+- image_path_reminder: /images/blog/pale-nails/pale-nails/filename.webp
+- internal_link_url_reminder: cluster = /blog/pale-nails/[slug]. Cross-site = full URL above.
+- hero_image_reminder: frontmatter only.
+- strong_tag_reminder: scan every paragraph.
+- expert_quote_reminder: frontmatter expert: ben-frederick-md. Word-for-word extracts only, meaning never altered.
